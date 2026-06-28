@@ -1,0 +1,12 @@
+{
+  "name": "mitescout-enterprise",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["api", "web", "mobile"],
+  "scripts": {
+    "api": "npm run dev --workspace=api",
+    "web": "npm run dev --workspace=web",
+    "mobile": "npm run start --workspace=mobile",
+    "install:all": "npm install --workspaces"
+  }
+}

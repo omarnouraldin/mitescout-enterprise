@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "MiteScout",
+    "slug": "mitescout-enterprise",
+    "version": "1.0.0",
+    "scheme": "mitescout",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1a3a1a"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mitescout.enterprise",
+      "infoPlist": {
+        "NSCameraUsageDescription": "MiteScout needs camera access to scan leaves for spider mites.",
+        "NSLocationWhenInUseUsageDescription": "MiteScout uses your location to log the GPS coordinates of each scan."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1a3a1a"
+      },
+      "package": "com.mitescout.enterprise",
+      "permissions": ["CAMERA", "ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-camera",
+      ["expo-location", { "locationAlwaysAndWhenInUsePermission": "Allow MiteScout to use your location." }]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
